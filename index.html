@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- social:start -->
+<meta name="description" content="Six illustrated theory sessions on hip-hop dance for complete beginners: the 1973 Bronx party, the beat, bounce and rock, the classic steps and who made them, a groove lab you can play with, and how a cypher works. Free, by Phoebe Fu.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Learn with Phoebe">
+<meta property="og:title" content="Learn Hip-hop Dance with Phoebe">
+<meta property="og:description" content="The story, the beat, the body, the steps and the circle. Hip-hop dance explained for people who have never danced it.">
+<meta property="og:url" content="https://phoebefu6.github.io/learn-hiphop-dance-with-phoebe/">
+<meta property="og:image" content="https://phoebefu6.github.io/learn-hiphop-dance-with-phoebe/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Learn Hip-hop Dance with Phoebe">
+<meta name="twitter:description" content="The story, the beat, the body, the steps and the circle.">
+<meta name="twitter:image" content="https://phoebefu6.github.io/learn-hiphop-dance-with-phoebe/assets/og-cover.png">
+<!-- social:end -->
+<title>Learn Hip-hop Dance with Phoebe</title>
+<link rel="stylesheet" href="assets/style.css?v=1">
+<style>
+
+  .stats-row { display: flex; gap: 2.4rem; margin-top: 1.5rem; flex-wrap: wrap; }
+  .stat b { display: block; font-size: 2.1rem; font-weight: 800; line-height: 1.05; font-variant-numeric: tabular-nums; }
+  .stat span { font-size: .72rem; opacity: 1; text-transform: uppercase; letter-spacing: .09em; font-weight: 600; }
+
+  .course-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+  .course-card {
+    border: 1px solid var(--hairline);
+    border-top: 4px solid var(--diff, var(--indigo));
+    border-radius: var(--radius);
+    padding: 1.2rem 1.3rem 1.1rem;
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    text-decoration: none;
+    color: var(--ink);
+    background: #fff;
+    transition: box-shadow .15s ease, border-color .15s ease, transform .15s ease;
+    position: relative;
+  }
+  .course-card:hover { border-color: var(--indigo-soft); border-top-color: var(--diff, var(--indigo)); box-shadow: 0 8px 28px rgba(var(--shadow-rgb),.16); transform: translateY(-3px); }
+  .course-card .cicon { font-size: 1.7rem; line-height: 1; }
+  .course-card .cnum { font-size: .72rem; font-weight: 700; color: var(--indigo); text-transform: uppercase; letter-spacing: .1em; }
+  .course-card h3 { font-size: 1.05rem; font-weight: 800; line-height: 1.3; }
+  .course-card p { font-size: .85rem; color: var(--muted); flex: 1; }
+  .course-card .meta { display: flex; gap: .4rem; flex-wrap: wrap; }
+
+  .diff-legend { display: flex; gap: 1rem; margin-top: 1.6rem; font-size: .74rem; color: var(--muted); font-weight: 600; flex-wrap: wrap; }
+  .diff-legend i { display: inline-block; width: .85rem; height: .35rem; border-radius: 999px; margin-right: .35rem; vertical-align: middle; }
+
+  .paths { margin-top: 2.6rem; }
+  .paths h2 { font-size: 1.3rem; font-weight: 800; margin-bottom: .3rem; }
+  .paths .plede { color: var(--muted); font-size: .92rem; margin-bottom: .8rem; }
+  .path { display: flex; gap: .55rem; align-items: center; padding: .75rem 0; border-bottom: .5px solid var(--hairline); flex-wrap: wrap; }
+  .path:last-child { border-bottom: none; }
+  .path b { min-width: 15.5rem; font-size: .9rem; }
+  .path .pstep { background: var(--indigo-50); color: var(--indigo-deep); border-radius: 999px; padding: .16rem .68rem; font-weight: 700; font-size: .8rem; text-decoration: none; transition: all .12s ease; }
+  .path .pstep:hover { background: var(--indigo); color: #fff; }
+  .path .parr { color: var(--muted); font-weight: 700; }
+
+  .mm-section { margin-top: 1.6rem; }
+  .mm-section h2 { font-size: 1.3rem; font-weight: 800; margin-bottom: .2rem; }
+  .mm-section .mm-lede { color: var(--muted); font-size: .92rem; margin-bottom: .4rem; }
+  .mm-wrap { border: 1px solid var(--hairline); border-radius: var(--radius); background: linear-gradient(180deg,#fff,var(--indigo-50)); padding: .6rem; overflow-x: auto; }
+  .mm-svg { width: 100%; height: auto; display: block; max-width: 60rem; margin: 0 auto; min-width: 34rem; }
+  .mm-link { cursor: pointer; text-decoration: none; }
+  .mm-node rect { transition: opacity .15s ease, filter .15s ease; }
+  .mm-node text { pointer-events: none; }
+  .mm-link:hover .mm-node rect { filter: brightness(1.06); }
+  .mm-edge { transition: opacity .15s ease; }
+
+  .not-this { border: 1px solid var(--hairline); border-left: 4px solid var(--clay); border-radius: var(--radius); background: #fff; padding: 1.1rem 1.3rem; margin-top: 1.2rem; }
+  .not-this h3 { font-size: .95rem; font-weight: 800; margin-bottom: .5rem; }
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <div class="eyebrow">Learn with Phoebe · Dance</div>
+    <h1>Learn <span class="accent">Hip-hop Dance</span> with Phoebe</h1>
+    <p class="sub">You have seen the Running Man at a wedding and a spin on a video, and somebody called both of them hip-hop. Six illustrated sessions on the theory of the dance for people who have never danced it: who made it, what dancers hear, what the body is doing, what the steps are called, and how to behave in a circle. The groove comes before the steps.</p>
+    <div class="stats-row">
+      <div class="stat"><b data-count="6">6</b><span>sessions</span></div>
+      <div class="stat"><b data-count="8">8</b><span>party steps by name</span></div>
+      <div class="stat"><b data-count="2">2</b><span>ways to bounce</span></div>
+      <div class="stat"><b data-count="50">50</b><span>years of history</span></div>
+      <div class="stat"><b data-count="45">45</b><span>min per session</span></div>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="section">
+    <div style="margin-top:28px;border:1px solid var(--hairline);border-radius:var(--radius);background:var(--indigo-50);padding:18px 18px 10px"><svg viewBox="0 0 980 216" role="img" aria-label="Seven dancers in a row, each in a different key pose: toprock, Running Man, Cabbage Patch, hands up, Dougie, Bart Simpson and Harlem Shake" style="width:100%;display:block"><g fill="none" stroke="#171A33" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(14 8) scale(1.1)"><path d="M8 153 H112" stroke="#CDD2F5" stroke-width="2"/><path d="M53.0 86.0 L77.0 110.1 L74.0 143.0" stroke="#171A33" stroke-width="12.4"/><path d="M53.0 86.0 L77.0 110.1 L74.0 143.0" stroke="#B7BEF7" stroke-width="9"/><path d="M78.0 140.0 h-8 q-5 1 -6 7 h14 z" fill="#FFFFFF" stroke-width="1.6"/><path d="M67.0 86.0 L77.5 118.4 L58.0 145.0" stroke="#171A33" stroke-width="12.4"/><path d="M67.0 86.0 L77.5 118.4 L58.0 145.0" stroke="#B7BEF7" stroke-width="9"/><path d="M54.0 142.0 h8 q5 1 6 7 h-14 z" fill="#FFFFFF" stroke-width="1.6"/><path d="M49.0 43.1 L76.9 45.1 L67.0 86.0 L53.0 86.0 Z" stroke="#171A33" stroke-width="11.4" fill="#2233E6"/><path d="M49.0 43.1 L76.9 45.1 L67.0 86.0 L53.0 86.0 Z" fill="#2233E6" stroke="#2233E6" stroke-width="8"/><circle cx="64.1" cy="27.1" r="10.5" fill="#A9714B" stroke-width="1.7"/><path d="M53.6 25.1 A10.5 10.5 0 0 1 74.6 25.1  Z" fill="#A3209A" stroke-width="1.7"/><path d="M49.0 43.1 L32.2 30.5 L28.0 50.0" stroke="#171A33" stroke-width="10.4"/><path d="M49.0 43.1 L32.2 30.5 L28.0 50.0" stroke="#2233E6" stroke-width="7"/><circle cx="28.0" cy="50.0" r="4" fill="#A9714B" stroke-width="1.5"/><path d="M76.9 45.1 L94.9 34.2 L92.0 54.0" stroke="#171A33" stroke-width="10.4"/><path d="M76.9 45.1 L94.9 34.2 L92.0 54.0" stroke="#2233E6" stroke-width="7"/><circle cx="92.0" cy="54.0" r="4" fill="#A9714B" stroke-width="1.5"/></g></g><text x="80" y="202" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#141E8C">Toprock</text><g fill="none" stroke="#171A33" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(152 8) scale(1.1)"><path d="M8 153 H112" stroke="#CDD2F5" stroke-width="2"/><path d="M59.4 41.9 L64.0 62.4 L84.0 62.0" stroke="#171A33" stroke-width="10.4"/><path d="M59.4 41.9 L64.0 62.4 L84.0 62.0" stroke="#A3209A" stroke-width="7"/><circle cx="84.0" cy="62.0" r="4" fill="#A9714B" stroke-width="1.5"/><path d="M56.0 84.0 L89.8 87.2 L78.0 118.0" stroke="#171A33" stroke-width="12.4"/><path d="M56.0 84.0 L89.8 87.2 L78.0 118.0" stroke="#EBC4E8" stroke-width="9"/><path d="M74.0 115.0 h8 q5 1 6 7 h-14 z" fill="#FFFFFF" stroke-width="1.6"/><path d="M60.0 84.0 L71.6 115.9 L56.0 145.0" stroke="#171A33" stroke-width="12.4"/><path d="M60.0 84.0 L71.6 115.9 L56.0 145.0" stroke="#EBC4E8" stroke-width="9"/><path d="M52.0 142.0 h8 q5 1 6 7 h-14 z" fill="#FFFFFF" stroke-width="1.6"/><path d="M59.4 41.9 L65.4 42.5 L60.0 84.0 L56.0 84.0 Z" stroke="#171A33" stroke-width="16.4" fill="#A3209A"/><path d="M59.4 41.9 L65.4 42.5 L60.0 84.0 L56.0 84.0 Z" fill="#A3209A" stroke="#A3209A" stroke-width="13"/><circle cx="66.2" cy="25.3" r="10.5" fill="#A9714B" stroke-width="1.7"/><path d="M55.7 23.3 A10.5 10.5 0 0 1 76.7 23.3 h7 Z" fill="#2233E6" stroke-width="1.7"/><path d="M65.4 42.5 L48.5 55.1 L42.0 74.0" stroke="#171A33" stroke-width="10.4"/><path d="M65.4 42.5 L48.5 55.1 L42.0 74.0" stroke="#A3209A" stroke-width="7"/><circle cx="42.0" cy="74.0" r="4" fill="#A9714B" stroke-width="1.5"/></g></g><text x="218" y="202" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#141E8C">Running Man</text><g fill="none" stroke="#171A33" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(290 8) scale(1.1)"><path d="M8 153 H112" stroke="#CDD2F5" stroke-width="2"/><path d="M55.0 92.0 L30.0 115.1 L44.0 145.0" stroke="#171A33" stroke-width="12.4"/><path d="M55.0 92.0 L30.0 115.1 L44.0 145.0" stroke="#B7BEF7" stroke-width="9"/><path d="M48.0 142.0 h-8 q-5 1 -6 7 h14 z" fill="#FFFFFF" stroke-width="1.6"/><path d="M69.0 92.0 L93.3 115.8 L78.0 145.0" stroke="#171A33" stroke-width="12.4"/><path d="M69.0 92.0 L93.3 115.8 L78.0 145.0" stroke="#B7BEF7" stroke-width="9"/><path d="M74.0 142.0 h8 q5 1 6 7 h-14 z" fill="#FFFFFF" stroke-width="1.6"/><path d="M52.5 48.8 L80.3 51.7 L69.0 92.0 L55.0 92.0 Z" stroke="#171A33" stroke-width="11.4" fill="#2233E6"/><path d="M52.5 48.8 L80.3 51.7 L69.0 92.0 L55.0 92.0 Z" fill="#2233E6" stroke="#2233E6" stroke-width="8"/><circle cx="68.2" cy="33.3" r="10.5" fill="#A9714B" stroke-width="1.7"/><path d="M57.7 31.3 A10.5 10.5 0 0 1 78.7 31.3  Z" fill="#A3209A" stroke-width="1.7"/><path d="M52.5 48.8 L59.1 68.7 L78.0 62.0" stroke="#171A33" stroke-width="10.4"/><path d="M52.5 48.8 L59.1 68.7 L78.0 62.0" stroke="#2233E6" stroke-width="7"/><circle cx="78.0" cy="62.0" r="4" fill="#A9714B" stroke-width="1.5"/><path d="M80.3 51.7 L101.3 51.1 L88.0 66.0" stroke="#171A33" stroke-width="10.4"/><path d="M80.3 51.7 L101.3 51.1 L88.0 66.0" stroke="#2233E6" stroke-width="7"/><circle cx="88.0" cy="66.0" r="4" fill="#A9714B" stroke-width="1.5"/></g></g><text x="356" y="202" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#141E8C">Cabbage Patch</text><g fill="none" stroke="#171A33" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(428 8) scale(1.1)"><path d="M8 153 H112" stroke="#CDD2F5" stroke-width="2"/><path d="M53.0 80.0 L43.5 112.6 L50.0 145.0" stroke="#171A33" stroke-width="12.4"/><path d="M53.0 80.0 L43.5 112.6 L50.0 145.0" stroke="#EBC4E8" stroke-width="9"/><path d="M54.0 142.0 h-8 q-5 1 -6 7 h14 z" fill="#FFFFFF" stroke-width="1.6"/><path d="M67.0 80.0 L76.5 112.6 L70.0 145.0" stroke="#171A33" stroke-width="12.4"/><path d="M67.0 80.0 L76.5 112.6 L70.0 145.0" stroke="#EBC4E8" stroke-width="9"/><path d="M66.0 142.0 h8 q5 1 6 7 h-14 z" fill="#FFFFFF" stroke-width="1.6"/><path d="M46.0 38.0 L74.0 38.0 L67.0 80.0 L53.0 80.0 Z" stroke="#171A33" stroke-width="11.4" fill="#A3209A"/><path d="M46.0 38.0 L74.0 38.0 L67.0 80.0 L53.0 80.0 Z" fill="#A3209A" stroke="#A3209A" stroke-width="8"/><circle cx="60.0" cy="21.0" r="10.5" fill="#A9714B" stroke-width="1.7"/><path d="M49.5 19.0 A10.5 10.5 0 0 1 70.5 19.0  Z" fill="#2233E6" stroke-width="1.7"/><path d="M46.0 38.0 L26.7 29.7 L36.0 12.0" stroke="#171A33" stroke-width="10.4"/><path d="M46.0 38.0 L26.7 29.7 L36.0 12.0" stroke="#A3209A" stroke-width="7"/><circle cx="36.0" cy="12.0" r="4" fill="#A9714B" stroke-width="1.5"/><path d="M74.0 38.0 L93.3 29.7 L84.0 12.0" stroke="#171A33" stroke-width="10.4"/><path d="M74.0 38.0 L93.3 29.7 L84.0 12.0" stroke="#A3209A" stroke-width="7"/><circle cx="84.0" cy="12.0" r="4" fill="#A9714B" stroke-width="1.5"/></g></g><text x="494" y="202" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#141E8C">The ring</text><g fill="none" stroke="#171A33" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(566 8) scale(1.1)"><path d="M8 153 H112" stroke="#CDD2F5" stroke-width="2"/><path d="M53.0 88.0 L32.3 115.0 L46.0 145.0" stroke="#171A33" stroke-width="12.4"/><path d="M53.0 88.0 L32.3 115.0 L46.0 145.0" stroke="#B7BEF7" stroke-width="9"/><path d="M50.0 142.0 h-8 q-5 1 -6 7 h14 z" fill="#FFFFFF" stroke-width="1.6"/><path d="M67.0 88.0 L88.4 114.4 L76.0 145.0" stroke="#171A33" stroke-width="12.4"/><path d="M67.0 88.0 L88.4 114.4 L76.0 145.0" stroke="#B7BEF7" stroke-width="9"/><path d="M72.0 142.0 h8 q5 1 6 7 h-14 z" fill="#FFFFFF" stroke-width="1.6"/><path d="M41.7 47.7 L69.5 44.8 L67.0 88.0 L53.0 88.0 Z" stroke="#171A33" stroke-width="11.4" fill="#2233E6"/><path d="M41.7 47.7 L69.5 44.8 L67.0 88.0 L53.0 88.0 Z" fill="#2233E6" stroke="#2233E6" stroke-width="8"/><circle cx="53.8" cy="29.3" r="10.5" fill="#A9714B" stroke-width="1.7"/><path d="M43.3 27.3 A10.5 10.5 0 0 1 64.3 27.3  Z" fill="#A3209A" stroke-width="1.7"/><path d="M41.7 47.7 L31.3 66.0 L40.0 84.0" stroke="#171A33" stroke-width="10.4"/><path d="M41.7 47.7 L31.3 66.0 L40.0 84.0" stroke="#2233E6" stroke-width="7"/><circle cx="40.0" cy="84.0" r="4" fill="#A9714B" stroke-width="1.5"/><path d="M69.5 44.8 L88.4 35.5 L72.0 24.0" stroke="#171A33" stroke-width="10.4"/><path d="M69.5 44.8 L88.4 35.5 L72.0 24.0" stroke="#2233E6" stroke-width="7"/><circle cx="72.0" cy="24.0" r="4" fill="#A9714B" stroke-width="1.5"/></g></g><text x="632" y="202" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#141E8C">Dougie</text><g fill="none" stroke="#171A33" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(704 8) scale(1.1)"><path d="M8 153 H112" stroke="#CDD2F5" stroke-width="2"/><path d="M58.9 56.0 L73.9 70.6 L92.0 62.0" stroke="#171A33" stroke-width="10.4"/><path d="M58.9 56.0 L73.9 70.6 L92.0 62.0" stroke="#A3209A" stroke-width="7"/><circle cx="92.0" cy="62.0" r="4" fill="#A9714B" stroke-width="1.5"/><path d="M54.0 98.0 L67.1 129.4 L38.0 145.0" stroke="#171A33" stroke-width="12.4"/><path d="M54.0 98.0 L67.1 129.4 L38.0 145.0" stroke="#EBC4E8" stroke-width="9"/><path d="M34.0 142.0 h8 q5 1 6 7 h-14 z" fill="#FFFFFF" stroke-width="1.6"/><path d="M58.0 98.0 L88.5 113.1 L80.0 145.0" stroke="#171A33" stroke-width="12.4"/><path d="M58.0 98.0 L88.5 113.1 L80.0 145.0" stroke="#EBC4E8" stroke-width="9"/><path d="M76.0 142.0 h8 q5 1 6 7 h-14 z" fill="#FFFFFF" stroke-width="1.6"/><path d="M58.9 56.0 L64.8 56.8 L58.0 98.0 L54.0 98.0 Z" stroke="#171A33" stroke-width="16.4" fill="#A3209A"/><path d="M58.9 56.0 L64.8 56.8 L58.0 98.0 L54.0 98.0 Z" fill="#A3209A" stroke="#A3209A" stroke-width="13"/><circle cx="66.2" cy="39.6" r="10.5" fill="#A9714B" stroke-width="1.7"/><path d="M55.7 37.6 A10.5 10.5 0 0 1 76.7 37.6 h7 Z" fill="#2233E6" stroke-width="1.7"/><path d="M64.8 56.8 L45.9 66.0 L26.0 64.0" stroke="#171A33" stroke-width="10.4"/><path d="M64.8 56.8 L45.9 66.0 L26.0 64.0" stroke="#A3209A" stroke-width="7"/><circle cx="26.0" cy="64.0" r="4" fill="#A9714B" stroke-width="1.5"/></g></g><text x="770" y="202" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#141E8C">Bart Simpson</text><g fill="none" stroke="#171A33" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(842 8) scale(1.1)"><path d="M8 153 H112" stroke="#CDD2F5" stroke-width="2"/><path d="M53.0 86.0 L34.8 114.7 L48.0 145.0" stroke="#171A33" stroke-width="12.4"/><path d="M53.0 86.0 L34.8 114.7 L48.0 145.0" stroke="#B7BEF7" stroke-width="9"/><path d="M52.0 142.0 h-8 q-5 1 -6 7 h14 z" fill="#FFFFFF" stroke-width="1.6"/><path d="M67.0 86.0 L85.2 114.7 L72.0 145.0" stroke="#171A33" stroke-width="12.4"/><path d="M67.0 86.0 L85.2 114.7 L72.0 145.0" stroke="#B7BEF7" stroke-width="9"/><path d="M68.0 142.0 h8 q5 1 6 7 h-14 z" fill="#FFFFFF" stroke-width="1.6"/><path d="M39.6 46.7 L67.3 42.3 L67.0 86.0 L53.0 86.0 Z" stroke="#171A33" stroke-width="11.4" fill="#2233E6"/><path d="M39.6 46.7 L67.3 42.3 L67.0 86.0 L53.0 86.0 Z" fill="#2233E6" stroke="#2233E6" stroke-width="8"/><circle cx="50.8" cy="27.7" r="10.5" fill="#A9714B" stroke-width="1.7"/><path d="M40.3 25.7 A10.5 10.5 0 0 1 61.3 25.7  Z" fill="#A3209A" stroke-width="1.7"/><path d="M39.6 46.7 L21.1 56.7 L34.0 72.0" stroke="#171A33" stroke-width="10.4"/><path d="M39.6 46.7 L21.1 56.7 L34.0 72.0" stroke="#2233E6" stroke-width="7"/><circle cx="34.0" cy="72.0" r="4" fill="#A9714B" stroke-width="1.5"/><path d="M67.3 42.3 L82.5 56.8 L88.0 76.0" stroke="#171A33" stroke-width="10.4"/><path d="M67.3 42.3 L82.5 56.8 L88.0 76.0" stroke="#2233E6" stroke-width="7"/><circle cx="88.0" cy="76.0" r="4" fill="#A9714B" stroke-width="1.5"/></g></g><text x="908" y="202" text-anchor="middle" font-family="Inter,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" fill="#141E8C">Harlem Shake</text></svg></div>
+  </section>
+  <section class="section">
+    <div class="paths" style="margin-top:0">
+      <h2>The six sessions 🎧 <span style="font-size:.85rem;font-weight:600;color:var(--muted)">· from a Bronx party to your first jam</span></h2>
+      <p class="plede">The running case is <strong>Rae, a constructed office worker</strong> with a ticket to a community jam in six weeks and no idea what they will be looking at. Rae and everything Rae writes down are invented for teaching, and every page says so. The history, the people and the studies are real.</p>
+      <p class="plede"><strong>Theory, not a dance class.</strong> You will understand hip-hop dance and be able to try the basics. A web page cannot see you, so for technique find a teacher, and go where people dance together.</p>
+    </div>
+    <div class="course-grid">
+      <a class="course-card" href="courses/01-where-it-came-from.html" style="--diff:#34D399">
+        <span class="cicon">📻</span>
+        <span class="cnum">Session 1 · foundations</span>
+        <h3>Where it came from</h3>
+        <p>A back-to-school party in the Bronx, a stretched drum break, two coasts and the dances people still mix up. With names, dates and the arguments.</p>
+        <span class="meta"><span class="pill amber">▶ Start here</span></span>
+      </a>
+      <a class="course-card" href="courses/02-the-beat-and-the-groove.html" style="--diff:#34D399">
+        <span class="cicon">🥁</span>
+        <span class="cnum">Session 2 · foundations</span>
+        <h3>The beat and the groove</h3>
+        <p>Find the kick and the snare, count an eight, hear swing, and see why a rhythm that is not too plain and not too busy makes you move.</p>
+        <span class="meta"><span class="pill">clap on 2 and 4</span></span>
+      </a>
+      <a class="course-card" href="courses/03-how-the-body-moves.html" style="--diff:#34D399">
+        <span class="cicon">🦵</span>
+        <span class="cnum">Session 3 · foundations</span>
+        <h3>How the body moves</h3>
+        <p>Two kinds of bounce, four directions of rock, isolation, and a body scan that shows you what any dancer is really doing.</p>
+        <span class="meta"><span class="pill">knees before arms</span></span>
+      </a>
+      <a class="course-card" href="courses/04-steps-and-key-poses.html" style="--diff:#FBBF24">
+        <span class="cicon">🕺</span>
+        <span class="cnum">Session 4 · core</span>
+        <h3>Steps and key poses</h3>
+        <p>Running Man, Roger Rabbit, Cabbage Patch, Harlem Shake, Dougie and more: how to spot each one, and whose it is.</p>
+        <span class="meta"><span class="pill">drawn, named, credited</span></span>
+      </a>
+      <a class="course-card" href="courses/05-the-groove-lab.html" style="--diff:#F87171">
+        <span class="cicon">🎛️</span>
+        <span class="cnum">Session 5 · lab night</span>
+        <h3>The groove lab</h3>
+        <p>Play a beat, put a dancer down or up on it, speed it up and find the tempo where the bounce turns itself over.</p>
+        <span class="meta"><span class="pill amber">★ the lab</span></span>
+      </a>
+      <a class="course-card" href="courses/06-in-the-circle.html" style="--diff:#FB923C">
+        <span class="cicon">⭕</span>
+        <span class="cnum">Session 6 · deeper</span>
+        <h3>In the circle</h3>
+        <p>How a cypher works, where to stand, how to give credit, how to tell a groove from a routine, and a plan for your first jam.</p>
+        <span class="meta"><span class="pill amber">🎟️ your jam plan</span></span>
+      </a>
+    </div>
+    <div class="diff-legend">
+      <span><i style="background:#34D399"></i>foundations</span>
+      <span><i style="background:#FBBF24"></i>core</span>
+      <span><i style="background:#FB923C"></i>deeper</span>
+      <span><i style="background:#F87171"></i>lab night</span>
+    </div>
+  </section>
+  <section class="section">
+    <div class="paths" style="margin-top:0">
+      <h2>Your passport 🎫</h2>
+      <p class="plede">Clear all three quiz questions in a session and it gets stamped. Six stamps means you can tell the story with names in it, clap in the right place, see a bounce, name a step, and stand in a cypher without worrying. Stamps live in this browser only.</p>
+    </div>
+    <div class="pp-strip"></div>
+  </section>
+  <section class="section">
+    <div class="paths">
+      <h2>Choose your path 🗺️</h2>
+      <p class="plede">Three doors into the same circle.</p>
+      <div class="path"><b>🎟️ I am going to a show or a jam soon</b>
+        <a class="pstep" href="courses/01-where-it-came-from.html">1</a><span class="parr">→</span>
+        <a class="pstep" href="courses/04-steps-and-key-poses.html">4</a><span class="parr">→</span>
+        <a class="pstep" href="courses/06-in-the-circle.html">6</a>
+        <span style="font-size:.82rem;color:var(--muted)">the story, the steps, the manners</span>
+      </div>
+      <div class="path"><b>🎛️ I want to feel it first</b>
+        <a class="pstep" href="courses/02-the-beat-and-the-groove.html">2</a><span class="parr">→</span>
+        <a class="pstep" href="courses/03-how-the-body-moves.html">3</a><span class="parr">→</span>
+        <a class="pstep" href="courses/05-the-groove-lab.html">5</a>
+        <span style="font-size:.82rem;color:var(--muted)">hear the beat, find the bounce, play in the lab</span>
+      </div>
+      <div class="path"><b>⭕ The whole circle</b>
+        <a class="pstep" href="courses/01-where-it-came-from.html">1</a><span class="parr">→</span><a class="pstep" href="courses/02-the-beat-and-the-groove.html">2</a><span class="parr">→</span><a class="pstep" href="courses/03-how-the-body-moves.html">3</a><span class="parr">→</span><a class="pstep" href="courses/04-steps-and-key-poses.html">4</a><span class="parr">→</span><a class="pstep" href="courses/05-the-groove-lab.html">5</a><span class="parr">→</span><a class="pstep" href="courses/06-in-the-circle.html">6</a>
+        <span style="font-size:.82rem;color:var(--muted)">from no idea to a plan for your first jam</span>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="paths" style="margin-top:0">
+      <h2>What is certain and what is argued 🧾</h2>
+      <p class="plede">Dance history is passed on by people, so some of it disagrees. Here is how solid each big claim is.</p>
+    </div>
+    <table class="clean">
+      <tr><th>Claim</th><th>Status</th></tr>
+      <tr><td>"Hip-hop was born on 11 August 1973"</td><td><strong>Argued.</strong> The party happened. Whether it was the start of the music or of its legend is debated. Session 1</td></tr>
+      <tr><td>"Locking and popping are kinds of breakdancing"</td><td><strong>Wrong.</strong> They grew separately in California, to funk. Session 1</td></tr>
+      <tr><td>"Street dancers count in eights"</td><td><strong>Partly.</strong> Counting came in from studio dance in the 1970s. Session 2</td></tr>
+      <tr><td>"The more complicated the beat, the more you want to dance"</td><td><strong>Not what a study found.</strong> The middle won. Session 2</td></tr>
+      <tr><td>"MC Hammer invented the Running Man"</td><td><strong>Disputed.</strong> Several origins are claimed. Session 4</td></tr>
+      <tr><td>"Good dancers can do any bounce at any speed"</td><td><strong>Not supported.</strong> Skilled dancers slipped too, at a higher tempo. Session 5</td></tr>
+      <tr><td>"You can copyright a dance step"</td><td><strong>Not in the US.</strong> Longer original choreography is different. Session 6</td></tr>
+    </table>
+  </section>
+  <section class="section">
+    <div class="not-this">
+      <h3>If you wanted something else 🧭</h3>
+      <table class="clean">
+        <tr><th>If your question is</th><th>Go here instead</th></tr>
+        <tr><td>I want someone to teach me to dance</td><td>a local teacher or studio; ask what "hip-hop" means on their timetable</td></tr>
+        <tr><td>I want gentle movement at home</td><td><a href="https://phoebefu6.github.io/learn-yoga-with-phoebe/">Yoga at Home ↗</a></td></tr>
+        <tr><td>My legs give out before the song does</td><td><a href="https://phoebefu6.github.io/learn-strength-at-home-with-phoebe/">Strength at Home ↗</a></td></tr>
+        <tr><td>Which muscle does what, and how do joints move?</td><td><a href="https://phoebefu6.github.io/learn-yoga-theory-with-phoebe/courses/05-functional-anatomy.html">Yoga Theory, session 5 ↗</a></td></tr>
+        <tr><td><strong>I want to understand what I am watching.</strong></td><td><strong>you are in the right place</strong></td></tr>
+      </table>
+    </div>
+  </section>
+  <section class="section mm-section">
+    <h2>The knowledge map 🧠</h2>
+    <p class="mm-lede">The whole path at a glance - hover a session to spotlight its concepts, click any node to jump in.</p>
+    <div class="mm-wrap"><div id="mindmap"></div></div>
+  </section>
+  <footer class="pagefoot">
+    <span>learn-hiphop-dance-with-phoebe · by Phoebe Fu &nbsp;·&nbsp; 📚 <a href="https://phoebefu6.github.io/learn-with-phoebe/">Learn with Phoebe ↗</a></span>
+    <span>Neighbours on the shelf: <a href="https://phoebefu6.github.io/learn-strength-at-home-with-phoebe/">Strength at Home ↗</a> &nbsp;·&nbsp; <a href="https://phoebefu6.github.io/learn-yoga-with-phoebe/">Yoga at Home ↗</a></span>
+  </footer>
+</main>
+<script>
+window.MINDMAP_DATA = {
+ "title": "Hip-hop\nDance",
+ "centerColor": "#141E8C",
+ "sessions": [
+  {
+   "label": "Where it\ncame from",
+   "href": "courses/01-where-it-came-from.html",
+   "color": "#34D399",
+   "concepts": [
+    {
+     "label": "The break",
+     "href": "courses/01-where-it-came-from.html"
+    },
+    {
+     "label": "Two coasts",
+     "href": "courses/01-where-it-came-from.html"
+    },
+    {
+     "label": "Party to studio",
+     "href": "courses/01-where-it-came-from.html"
+    }
+   ]
+  },
+  {
+   "label": "The beat and\nthe groove",
+   "href": "courses/02-the-beat-and-the-groove.html",
+   "color": "#34D399",
+   "concepts": [
+    {
+     "label": "Boom and bap",
+     "href": "courses/02-the-beat-and-the-groove.html"
+    },
+    {
+     "label": "One eight",
+     "href": "courses/02-the-beat-and-the-groove.html"
+    },
+    {
+     "label": "Straight or swung",
+     "href": "courses/02-the-beat-and-the-groove.html"
+    }
+   ]
+  },
+  {
+   "label": "How the\nbody moves",
+   "href": "courses/03-how-the-body-moves.html",
+   "color": "#34D399",
+   "concepts": [
+    {
+     "label": "Down and up",
+     "href": "courses/03-how-the-body-moves.html"
+    },
+    {
+     "label": "Rock",
+     "href": "courses/03-how-the-body-moves.html"
+    },
+    {
+     "label": "Isolation",
+     "href": "courses/03-how-the-body-moves.html"
+    }
+   ]
+  },
+  {
+   "label": "Steps and\nkey poses",
+   "href": "courses/04-steps-and-key-poses.html",
+   "color": "#FBBF24",
+   "concepts": [
+    {
+     "label": "The runners",
+     "href": "courses/04-steps-and-key-poses.html"
+    },
+    {
+     "label": "Named by the arms",
+     "href": "courses/04-steps-and-key-poses.html"
+    },
+    {
+     "label": "Poses from next door",
+     "href": "courses/04-steps-and-key-poses.html"
+    }
+   ]
+  },
+  {
+   "label": "The groove\nlab",
+   "href": "courses/05-the-groove-lab.html",
+   "color": "#F87171",
+   "concepts": [
+    {
+     "label": "The 2013 study",
+     "href": "courses/05-the-groove-lab.html"
+    },
+    {
+     "label": "Two valleys",
+     "href": "courses/05-the-groove-lab.html"
+    },
+    {
+     "label": "Getting it back",
+     "href": "courses/05-the-groove-lab.html"
+    }
+   ]
+  },
+  {
+   "label": "In the\ncircle",
+   "href": "courses/06-in-the-circle.html",
+   "color": "#FB923C",
+   "concepts": [
+    {
+     "label": "The ring",
+     "href": "courses/06-in-the-circle.html"
+    },
+    {
+     "label": "Whose step?",
+     "href": "courses/06-in-the-circle.html"
+    },
+    {
+     "label": "Being a guest",
+     "href": "courses/06-in-the-circle.html"
+    }
+   ]
+  }
+ ]
+};
+</script>
+<script src="assets/mindmap.js?v=1"></script>
+<script src="assets/app.js?v=1"></script>
+</body>
+</html>
